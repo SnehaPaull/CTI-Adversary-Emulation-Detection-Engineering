@@ -156,7 +156,7 @@ The threat intelligence research was based on the Palo Alto Networks Unit 42 art
 
 ClickFix is a social engineering technique that attempts to persuade users to execute commands by presenting misleading error messages, verification requests or troubleshooting instructions.
 
-The selected research examined ClickFix activity associated with the delivery of NetSupport RAT.
+The selected research examined ClickFix activity associated with the delivery of NetSupport RAT malware.
 
 | Intelligence Attribute | Details |
 |---|---|
