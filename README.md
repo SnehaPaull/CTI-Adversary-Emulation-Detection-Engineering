@@ -69,7 +69,6 @@ The project involved:
               |                         |
               +------------+------------+
                            |
-                 Manual Assessment
                         VECTR
 ```
 
