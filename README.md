@@ -56,7 +56,6 @@ The project involved:
         | Domain Services                   | HTTP C2
         |                                   |
         +----------- Windows 10 ------------+
-                     Domain Endpoint
                      Sysmon
                      Atomic Red Team
                            |
